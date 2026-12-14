@@ -1,0 +1,1 @@
+Sistem Informasi Agenda Surat Masuk & Keluar Digital SD Negeri Cancung I Bubulan. Terintegrasi dengan Google Workspace (belajar.id), Google Spreadsheet, kamera scan, geotagging GPS, serta cetak laporan PDF A4 dan Excel (.xlsx).
